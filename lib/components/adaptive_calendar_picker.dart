@@ -1,7 +1,7 @@
 import 'dart:io';
 
 import 'package:cupertino_calendar_picker/cupertino_calendar_picker.dart';
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 
 class AdaptiveCalendarPicker {
   // The very first date in computer history
