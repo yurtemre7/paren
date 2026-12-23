@@ -27,6 +27,7 @@ dependencies:
       url: https://github.com/ABausG/home_widget
       path: packages/home_widget
   flutter_colorpicker: 1.1.0
+  material_ui: 1.10.0
   stupid_simple_sheet: 0.9.1+1
   json_annotation: 4.12.0
   cupertino_calendar_picker: ^3.0.0
