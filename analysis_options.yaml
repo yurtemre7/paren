@@ -10,6 +10,11 @@
 analyzer:
   errors:
     non_constant_identifier_names: ignore
+    # Flutter 3.50 deprecates package:flutter/material.dart in favor of
+    # package:material_ui, but its ThemeData/ThemeMode are distinct types
+    # that GetMaterialApp (package:get) cannot accept yet. Revisit the
+    # migration once get supports material_ui types.
+    deprecated_member_use: ignore
   exclude:
     - build/**
     - android/**
