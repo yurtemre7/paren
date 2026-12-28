@@ -17,7 +17,7 @@ dependencies:
   intl: any
 
   get: ^4.7.3
-  dio: 5.11.1
+  dio: 5.12.0
   shared_preferences: 2.5.6
   url_launcher: 6.3.3
   share_plus: 13.3.1
@@ -41,7 +41,7 @@ dev_dependencies:
   flutter_launcher_icons: 0.14.4
   json_serializable: 6.15.2
   # `dart run build_runner build`
-  build_runner: 2.17.1
+  build_runner: 2.17.2
   # `dart run msix:create`
   msix: 3.18.0
   integration_test:
